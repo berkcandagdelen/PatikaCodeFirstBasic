@@ -1,0 +1,6 @@
+@PatikaCodeFirstBasic_HostAddress = http://localhost:5169
+
+GET {{PatikaCodeFirstBasic_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

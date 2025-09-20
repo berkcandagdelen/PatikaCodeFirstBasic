@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PatikaCodeFirstBasic", "PatikaCodeFirstBasic\PatikaCodeFirstBasic.csproj", "{B90883D7-20C6-4056-BD39-903D602C055C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B90883D7-20C6-4056-BD39-903D602C055C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B90883D7-20C6-4056-BD39-903D602C055C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B90883D7-20C6-4056-BD39-903D602C055C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B90883D7-20C6-4056-BD39-903D602C055C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2961AD04-C5A3-4A10-83F9-603D355D8C33}
+	EndGlobalSection
+EndGlobal
